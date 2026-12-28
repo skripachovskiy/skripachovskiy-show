@@ -9,14 +9,28 @@
 @media(max-width:730px){nav{height:68px}.brand{font-size:clamp(14px,4vw,20px);gap:6px}.brand svg{width:32px;height:32px}nav .btn{padding:8px 12px;font-size:13px}nav .btn svg{width:18px;height:18px}.hero{display:block;height:auto;padding-top:38px}h1{font-size:11.35vw}.copy p{margin:20px 0;font-size:clamp(16px,4.4vw,21px)}.art{position:relative;right:auto;width:92%;margin:36px auto 0;height:auto}.art img{height:auto}.price{font-size:5vw;right:-5%}.stars{left:-4%}.buttons .btn{flex:auto;padding:13px 9px;font-size:clamp(12px,3.5vw,16px)}.buttons svg{width:19px;height:19px}.buttons{width:100%}section{padding:38px 0}.grid{margin-top:25px;gap:22px}#order p{font-size:18px}footer .wrap{justify-content:center}.mail{font-size:5vw}}
 @media(max-width:380px){nav .btn svg{display:block}nav .btn{font-size:0;gap:0;padding:9px}.buttons a svg{display:none}h2{font-size:27px}.buttons{gap:5px}.brand{letter-spacing:-.7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-@media(min-width:731px){h1{transform:scaleX(.88);transform-origin:left center}}.price{font-size:min(2.15vw,32px)}@media(max-width:730px){.price{font-size:4.45vw}h1{font-size:11vw}} article:nth-child(4),article:nth-child(8){background:#ffe441}article:nth-child(5),article:nth-child(9){background:#91dafe}article:nth-child(6){background:#c1abff}article:nth-child(7){background:#ff82c6}dialog{overscroll-behavior:contain}h3{overflow-wrap:anywhere}</style>
+@media(min-width:731px){h1{transform:scaleX(.88);transform-origin:left center}}.price{font-size:min(2.15vw,32px)}@media(max-width:730px){.price{font-size:4.45vw}h1{font-size:11vw}} article:nth-child(4),article:nth-child(8){background:#ffe441}article:nth-child(5),article:nth-child(9){background:#91dafe}article:nth-child(6){background:#c1abff}article:nth-child(7){background:#ff82c6}dialog{overscroll-behavior:contain}h3{overflow-wrap:anywhere}
+#combo{background:var(--k);color:var(--w);display:grid;grid-template-columns:2fr 1fr;border-radius:28px;box-shadow:6px 6px var(--p);margin:32px 0 46px;scroll-margin-top:24px}
+.program,.ticket{padding:clamp(23px,3vw,48px)}
+.program h3{margin:0;color:var(--y);font-size:clamp(24px,3.3vw,50px)}
+.program p{margin:16px 0}.program a{color:var(--y);text-decoration:underline;font-size:inherit}
+.program ul{padding:0;margin:20px 0 0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;font-size:16px}
+.program li{display:flex;gap:10px;align-items:baseline}.program li:before{content:'✦';color:var(--p)}
+.ticket{display:flex;flex-direction:column;justify-content:center;align-items:center;border-left:3px dashed #fffaf066;gap:20px}
+.ticket strong{margin:0;font-size:clamp(28px,3.4vw,50px);white-space:nowrap}.ticket .btn{background:var(--p);color:black;white-space:nowrap}
+.ticket svg{width:72px;height:72px;transform:rotate(12deg);color:var(--y)}
+#single{scroll-margin-top:22px;font-size:clamp(23px,2.4vw,36px)}
+@media(max-width:1100px){.links{gap:12px}.links a{font-size:14px}}
+@media(max-width:900px){#combo{grid-template-columns:1fr}.ticket{border-left:0;border-top:3px dashed #fffaf066;flex-direction:row;flex-wrap:wrap}.ticket svg{display:none}.ticket .btn{padding:15px 24px}}
+@media(max-width:590px){.program ul{grid-template-columns:1fr;gap:7px}.ticket{flex-direction:column;gap:14px}.program p{font-size:16px}.ticket strong{font-size:34px}}
+</style>
 <body id="top">
 <svg style="position:absolute;width:0;height:0"><defs>
 <symbol id="smile" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="currentColor"/><path d="M16 17v5m13-5v5M12 28q11 17 24 0" stroke="#ffe441" stroke-width="3.6"/></symbol>
 <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
 <symbol id="letter" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
 </defs></svg>
-<header><nav class="wrap"><a class="brand" href="#top"><svg><use href="#smile"/></svg>Скрипочевский</a><div class="links"><a href="#services">Услуги и цены</a><a href="#order">Как заказать</a><a href="#contacts">Контакты</a></div><a class="btn light" href="mailto:skripachovskiy@gmail.com"><svg><use href="#letter"/></svg>Написать мне</a></nav></header>
+<header><nav class="wrap"><a class="brand" href="#top"><svg><use href="#smile"/></svg>Скрипочевский</a><div class="links"><a href="#services">Услуги и цены</a><a href="#combo">Комбо</a><a href="#order">Как заказать</a><a href="#contacts">Контакты</a></div><a class="btn light" href="mailto:skripachovskiy@gmail.com"><svg><use href="#letter"/></svg>Написать мне</a></nav></header>
 <main><div class="wrap hero"><div class="copy"><h1>СКУЧНО?<br>ИСПРАВИМ!</h1>
 <p>Развлечения от Скрипочевского на выезд.<br>Вы даёте сценарий, я добавляю огня.</p>
 <div class="buttons"><a class="btn" href="#services">Выбрать услугу <svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
@@ -25,8 +39,12 @@
 <svg class="flash" viewBox="0 0 80 90"><path d="m35 4 38 1-31 34 27-4L13 87l15-40-23 4Z" fill="#ff82c6" stroke-width="4"/></svg>
 <svg class="stars" viewBox="0 0 60 80"><path fill="currentColor" d="M34 1Q34 29 59 32Q35 33 32 63Q31 34 7 32Q32 29 34 1M9 53Q10 64 19 65Q10 66 9 79Q8 66 0 65Q8 64 9 53"/></svg>
 <div class="price"><svg viewBox="0 0 200 160" preserveAspectRatio="none"><polygon id="burst" fill="#ff82c6" stroke-width="3"/></svg><small>от</small>3 000 ₽<small>за выезд</small></div></div></div></main>
-<section class="wrap" id="services"><h2>Услуги и цены</h2><div class="grid"></div></section>
-<section id="order"><div class="wrap"><h2>Как заказать</h2><p>Напишите мне, где и когда пройдёт праздник. Приложите свой сценарий — я его доработаю, согласую с вами и приеду выступать.</p><p>Базовый выезд стоит <b>3 000 ₽</b>. Если захотите добавить что-то особенное, заранее обсудим доплату по почте.</p><a class="btn booking"><svg><use href="#letter"/></svg>Обсудить выезд</a></div></section>
+<section class="wrap" id="services"><h2>Услуги и цены</h2><div id="combo"><div class="program"><h3>Жёсткое комбо</h3>
+<p>Триллион идей на один вечер. Беру <a href="#single">все 9 услуг</a>, пишу под вашу компанию единый сценарий и веду шоу от первого тоста до финальных титров.</p>
+<b>Плюс 10 бонусов в тарифе</b>
+<ul><li>Созвон для сбора ваших историй</li><li>Тайминг всего вечера</li><li>Трейлер праздника вживую</li><li>Знакомство гостей через мемы</li><li>Шуточный аукцион талантов</li><li>Детектор правды про друзей</li><li>Дубляж сценки из зала</li><li>Рэп-баттл комплиментов</li><li>Гимн компании из фраз гостей</li><li>Финальные титры с именами гостей</li></ul></div>
+<div class="ticket"><svg aria-hidden="true" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22"/><path d="M12 16l8 8m0-8-8 8m16-8 8 8m0-8-8 8M12 29q12 18 24 0" stroke-width="3"/></svg><strong>42 000 ₽</strong><a class="btn" id="bookCombo">Заказать комбо ↗</a></div></div><h3 id="single">Услуги по отдельности</h3><div class="grid"></div></section>
+<section id="order"><div class="wrap"><h2>Как заказать</h2><p>Напишите мне, где и когда пройдёт праздник. Для отдельного номера приложите свой сценарий — я его доработаю, согласую с вами и приеду выступать.</p><p>Базовый выезд стоит <b>3 000 ₽</b>. «Жёсткое комбо» со сценарием и всеми бонусами — <b>42 000 ₽</b>. Доплату за пожелания сверх тарифа заранее обсудим по почте.</p><a class="btn booking"><svg><use href="#letter"/></svg>Обсудить выезд</a></div></section>
 <footer id="contacts"><div class="wrap"><a class="mail" href="mailto:skripachovskiy@gmail.com">skripachovskiy@gmail.com</a><a href="#top">Наверх ↑</a></div></footer>
 <dialog><div class="row">Выпало!<button class="circle" id="close" aria-label="Закрыть">✕</button></div><h3></h3><p></p><strong>от 3 000 ₽</strong><br><a class="btn booking">Написать о выезде <svg><use href="#arrow"/></svg></a></dialog>
 <script>
@@ -44,6 +62,7 @@ const items=[
 ["Честный гороскоп","Составлю шуточный прогноз для вашей компании. Узнаем, кому звёзды сулят повышение, а кому — последний кусок торта.","M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"]]
 function mail(name){return 'mailto:skripachovskiy@gmail.com?subject='+encodeURIComponent('Выезд — '+name)+'&body='+encodeURIComponent('Здравствуйте! Хочу обсудить выезд.\nДата и время: \nМесто: \nСценарий и пожелания: ')}
 q('.grid').innerHTML=items.map(([name,desc,path])=>`<article><div class="row"><svg viewBox="0 0 24 24"><path d="${path}"/></svg><a class="circle" aria-label="Написать — ${name}" href="${mail(name)}"><svg><use href="#arrow"/></svg></a></div><h3>${name}</h3><p>${desc}</p><strong>от 3 000 ₽</strong></article>`).join('')
+q('#bookCombo').href=mail('Жёсткое комбо за 42 000 ₽')
 q('.booking').href=mail('Мой праздник')
 let last=-1
 q('#random').onclick=()=>{last=last<0?Math.floor(Math.random()*items.length):(last+1+Math.floor(Math.random()*(items.length-1)))%items.length
@@ -144,5 +163,6 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
  -->
+
 
 
