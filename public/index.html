@@ -9,7 +9,7 @@
 @media(max-width:730px){nav{height:68px}.brand{font-size:clamp(14px,4vw,20px);gap:6px}.brand svg{width:32px;height:32px}nav .btn{padding:8px 12px;font-size:13px}nav .btn svg{width:18px;height:18px}.hero{display:block;height:auto;padding-top:38px}h1{font-size:11.35vw}.copy p{margin:20px 0;font-size:clamp(16px,4.4vw,21px)}.art{position:relative;right:auto;width:92%;margin:36px auto 0;height:auto}.art img{height:auto}.price{font-size:5vw;right:-5%}.stars{left:-4%}.buttons .btn{flex:auto;padding:13px 9px;font-size:clamp(12px,3.5vw,16px)}.buttons svg{width:19px;height:19px}.buttons{width:100%}section{padding:38px 0}.grid{margin-top:25px;gap:22px}#order p{font-size:18px}footer .wrap{justify-content:center}.mail{font-size:5vw}}
 @media(max-width:380px){nav .btn svg{display:block}nav .btn{font-size:0;gap:0;padding:9px}.buttons a svg{display:none}h2{font-size:27px}.buttons{gap:5px}.brand{letter-spacing:-.7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-@media(min-width:731px){h1{transform:scaleX(.88);transform-origin:left center}}.price{font-size:min(2.15vw,32px)}@media(max-width:730px){.price{font-size:4.45vw}h1{font-size:11vw}} </style>
+@media(min-width:731px){h1{transform:scaleX(.88);transform-origin:left center}}.price{font-size:min(2.15vw,32px)}@media(max-width:730px){.price{font-size:4.45vw}h1{font-size:11vw}} article:nth-child(4),article:nth-child(8){background:#ffe441}article:nth-child(5),article:nth-child(9){background:#91dafe}article:nth-child(6){background:#c1abff}article:nth-child(7){background:#ff82c6}dialog{overscroll-behavior:contain}h3{overflow-wrap:anywhere}</style>
 <body id="top">
 <svg style="position:absolute;width:0;height:0"><defs>
 <symbol id="smile" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="currentColor"/><path d="M16 17v5m13-5v5M12 28q11 17 24 0" stroke="#ffe441" stroke-width="3.6"/></symbol>
@@ -35,12 +35,18 @@ q('#burst').setAttribute('points',Array.from({length:32},(_,i)=>[100+Math.cos(i*
 const items=[
 ['Корпоратив','Проведу конкурсы и устрою шуточную премию для коллег. Готовьте номинации!','M2 22 7 8Q16 10 16 17ZM7 8Q11 19 16 17M11 7Q15 6 14 2M17 11Q18 7 22 8M18 5l2-2M20 14l2 1M7 4 5 2'],
 ['Поздравление','Ворвусь в разгар праздника и произнесу тост с шутками, которые поймут только свои.','M3 10h18v12H3ZM2 6h20v4H2ZM12 6v16M12 6C1 7 7-4 12 6C17-4 23 7 12 6'],
-['Розыгрыш','Сыграю неожиданного гостя по вашему сценарию. Вместе придумаем, как эффектно раскрыть секрет.','M2 5Q12 9 22 5V11Q21 20 12 22Q3 20 2 11ZM6 12q2-3 4 0M14 12q2-3 4 0M8 16q4 5 8 0']]
+['Розыгрыш','Сыграю неожиданного гостя по вашему сценарию. Вместе придумаем, как эффектно раскрыть секрет.','M2 5Q12 9 22 5V11Q21 20 12 22Q3 20 2 11ZM6 12q2-3 4 0M14 12q2-3 4 0M8 16q4 5 8 0'],
+["Самый лучший газан Орео","Если твой друг влюбился в шоколадку, помогу ему признаться в чувствах. Я зачитываю признание, он держит шоколадку. Главное — не съесть её до финала.","M21 12A9 9 0 1 1 12 3Q11 8 16 8Q16 13 21 12ZM7 10h1m3 6h1m4-1h1M7 14h0M18 3h0m3 4h0"],
+["Новости вечеринки","Выйду в прямой эфир прямо из-за стола. Возьму интервью у гостей и выясню, кто первым сказал «я ненадолго».","M3 7h18v14H3ZM7 2l5 5 5-5M7 11h6v6H7ZM17 12h0m0 4h0"],
+["Квиз про своих","Соберу из ваших историй викторину. Проверим, кто помнит, с чего всё началось, а кто рассказывает каждый раз новую версию.","M12 2a10 10 0 1 0 .01 0M9 9a3 3 0 1 1 4 3q-1 .5-1 2M12 18h0"],
+["Баттл тостов","Дам гостям по три случайных слова и минуту на тост. Сам покажу, как пожелать счастья через «пельмень», «ипотеку» и «космос».","M7 3h10v6q0 6-5 6T7 9ZM7 5H2q0 7 6 7M17 5h5q0 7-6 7M12 15v6m-5 0h10"],
+["Озвучка фото","Вы выбираете старые фотографии, а я озвучиваю мысли людей в кадре. Да, того парня на заднем плане тоже.","M2 4h20v16H2ZM2 17l6-6 5 5 3-3 6 6M16 8a1 1 0 1 0 .01 0"],
+["Честный гороскоп","Составлю шуточный прогноз для вашей компании. Узнаем, кому звёзды сулят повышение, а кому — последний кусок торта.","M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"]]
 function mail(name){return 'mailto:skripachovskiy@gmail.com?subject='+encodeURIComponent('Выезд — '+name)+'&body='+encodeURIComponent('Здравствуйте! Хочу обсудить выезд.\nДата и время: \nМесто: \nСценарий и пожелания: ')}
 q('.grid').innerHTML=items.map(([name,desc,path])=>`<article><div class="row"><svg viewBox="0 0 24 24"><path d="${path}"/></svg><a class="circle" aria-label="Написать — ${name}" href="${mail(name)}"><svg><use href="#arrow"/></svg></a></div><h3>${name}</h3><p>${desc}</p><strong>от 3 000 ₽</strong></article>`).join('')
 q('.booking').href=mail('Мой праздник')
 let last=-1
-q('#random').onclick=()=>{last=last<0?Math.floor(Math.random()*3):(last+1+Math.floor(Math.random()*2))%3
+q('#random').onclick=()=>{last=last<0?Math.floor(Math.random()*items.length):(last+1+Math.floor(Math.random()*(items.length-1)))%items.length
 const [name,desc]=items[last];q('dialog h3').textContent=name;q('dialog p').textContent=desc;q('dialog a').href=mail(name);q('dialog').showModal()}
 q('#close').onclick=()=>q('dialog').close()
 </script></body></html>
